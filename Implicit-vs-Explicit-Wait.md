@@ -1,4 +1,4 @@
-## **Implicit Wait** – global timeout applied to all element searches.
+**Implicit Wait** – global timeout applied to all element searches.
 **Explicit Wait** – used for specific conditions (e.g. visibility, clickability).
 
 Do not mix both; prefer explicit waits for dynamic pages.
