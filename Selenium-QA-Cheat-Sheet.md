@@ -2,9 +2,9 @@
 
 ## 1. [Implicit vs Explicit Wait](https://github.com/Nkk15-21/Java-Selenium/wiki/Implicit-vs-Explicit-Wait)
 
-## 2. [findElement vs findElements](https://github.com/Nkk15-21/Java-Selenium/wiki/Home/_edit#2-findelement-vs-findelements)
+## 2. [findElement vs findElements](https://github.com/Nkk15-21/Java-Selenium/wiki/FindElement-vs-findElements)
 
-## 3. [NoSuchElementException vs TimeoutException](https://github.com/Nkk15-21/Java-Selenium/wiki/Home/_edit#3-nosuchelementexception-vs-timeoutexception)
+## 3. [NoSuchElementException vs TimeoutException](https://github.com/Nkk15-21/Java-Selenium/wiki/NoSuchElementException-vs-TimeoutException)
 
 ## 4. [StaleElementReferenceException](https://github.com/Nkk15-21/Java-Selenium/wiki/Home/_edit#4-staleelementreferenceexception)
 
